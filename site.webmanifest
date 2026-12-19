@@ -1,0 +1,24 @@
+{
+  "name": "Triumph — A Mathematical Strategy Game",
+  "short_name": "Triumph",
+  "description": "A mathematical strategy game based on Sperner’s Lemma, invented by Kenneth (Jacob M) Ward.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f2e8",
+  "theme_color": "#14213d",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
+
